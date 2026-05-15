@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+</head>
+<body>
+    <div class="wrap">
+        <div class="card">
+            <h1><i class="ti ti-checklist"></i>Minha lista de tarefas</h1>
+
+            <div class="input-row">
+                <input id="inp" type="text" placeholder="ex: comprar pão..." />
+                <button class="btn-add" id="btnAdd">
+                    <i class="ti ti-plus"></i> Adicionar
+                </button>
+            </div>
+
+            <div class="filters">
+                <button class="pill active" data-filter="todas">Todas</button>
+                <button class="pill" data-filter="pendentes">Pendentes</button>
+                <button class="pill" data-filter="concluidas">Concluídas</button>
+            </div>
+
+            <div id="lista"></div>
+            <p class="counter" id="counter"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
